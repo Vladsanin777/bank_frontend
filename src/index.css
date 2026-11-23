@@ -1,8 +1,15 @@
-h1{
- text-align: center;
+body {
+    background-image:url("./assets/as.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: left center;
+    height: 100dvh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    margin: 0px;
 }
-
-h2 {
- text-align: center;
-
+div {
+     margin: 20px 0px 0px 0px;
 }
