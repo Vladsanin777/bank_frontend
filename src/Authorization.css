@@ -1,43 +1,78 @@
-h1 {
-  font-size: 24px;
-  font-weight: bold;
-  text-align: center;
-  box-sizing: border-box;
-  background-color: #df3131;
 
-}
+.wrapper {
+    width: 460px;
+    max-width: 90%;
+    margin: 70px auto;
+    padding: 35px;
 
-input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #444;
-    border-radius: 10px;
-    background-color: #202020;
-    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+
+    background: rgba(12, 20, 32, 0.88);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid #55e6d0;
+    border-radius: 22px;
+
+    box-shadow:
+        0 0 5px #55e6d0,
+        0 0 15px rgba(85, 230, 208, 0.5),
+        0 0 35px rgba(85, 230, 208, 0.2);
+
     box-sizing: border-box;
-    outline: none;
-    transition: border-color 0.2s;
 }
 
-input:focus {
-    border-color: #806aff;
+.wrapper h1 {
+    text-align: center;
+    color: #55e6d0;
+    background: transparent;
+    font-size: 32px;
+    margin: 0 0 10px;
 }
-.bt {
-    display: inline-flex;
-   
-    justify-content: center;
-
-    padding: 10px 24px;
-    background: blue;
-    color: white;
-
+.wrapper nav{
+    display: flex;
+    flex-direction: column;
+    margin: 15px;}
+.wrapper a,
+.wrapper button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
     text-decoration: none;
-    border-radius: 50px;
-    margin: 5px;
 
-    transition: 0.2s;
+    color: #55e6d0;
+    background: rgba(85, 230, 208, 0.07);
+
+    border: 1px solid rgba(85, 230, 208, 0.45);
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.25s;
 }
 
-Link:hover {
-    background: darkblue;
+.wrapper a:hover,
+.wrapper button:hover {
+    background: rgba(85, 230, 208, 0.18);
+    border-color: #55e6d0;
+    box-shadow: 0 0 15px rgba(85, 230, 208, 0.35);
+    transform: translateY(-2px);
+}
+
+/* Кнопка регистрации */
+.wrapper .register {
+    margin-top: 12px;
+    color: #10232a;
+    background: #55e6d0;
+    border-color: #55e6d0;
+}
+
+.wrapper .register:hover {
+    background: #80ffeb;
+    box-shadow: 0 0 20px rgba(85, 230, 208, 0.6);
 }

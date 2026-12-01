@@ -6,7 +6,8 @@ import { Link,Route, Routes } from 'react-router-dom';
 function Authorization (){
 return (
 <>
-<h1>Nexus bank</h1>  
+<div className='wrapper'>
+<h1 >Nexus bank</h1>  
 <nav> 
 <li><Link className="bt" to={{ pathname: "/vxo", search: "?method=phone" }} target="_blank" rel="noopener noreferrer">
     По телефону и паролю
@@ -27,8 +28,12 @@ return (
     По логину и паролю
 </Link>  
 </li>
+<li> <Link to="/register" className="register-link">
+            Создать аккаунт
+</Link>
+</li>
 
 </nav>
-
+</div>
 </>)}
 export default Authorization
