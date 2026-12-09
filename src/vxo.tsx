@@ -3,6 +3,7 @@ import {useState} from 'react'
 import Authorization from './Authorization';
 import type { ChangeEvent } from 'react';
 import './vxo.css'
+import 'boxicons/css/boxicons.min.css'; 
 
 export default function Vxo() {
   const [searchParams] = useSearchParams();
@@ -14,29 +15,7 @@ export default function Vxo() {
         number:''
       });
 
-  function handle_loginChange(e: ChangeEvent<HTMLInputElement>){
-    SetForms({...forms,
-      login: e.target.value
-    })
-  }
-
-    function handle_passwordChange(e: ChangeEvent<HTMLInputElement>){
-      SetForms({...forms,
-        password: e.target.value
-      })
-    }
-
-    function handle_number_cardChange(e:ChangeEvent<HTMLInputElement>)
-    {SetForms({...forms,
-      number_card:e.target.value
-    })
-  }
-
-    function hanle_numberChange(e:ChangeEvent<HTMLInputElement>)
-    {SetForms({...forms,
-      number:e.target.value
-    })}
-
+ 
 return (<>
     
      
@@ -44,38 +23,46 @@ return (<>
       <h1>Nexus bank</h1>
       {method === 'phone' && (<>
       <form action=''  method='post'>
-      <label >Номер телефона:
-      <input value ={forms.number} onChange = {hanle_numberChange}id="phone" type="tel"  placeholder="+7 800 555 35 35" required/>
+      <label >Номер телефона: <div className="input-box"> <i className='bx bx-phone'></i>
+      <input value ={forms.number} onChange = {(e) => {SetForms({...forms, number: e.target.value})}}id="phone" type="tel"  minLength={9} maxLength={10}  placeholder="+7 800 555 35 35" required/>
+      </div>
       </label> 
-      <label >Введите пароль:
-      <input value={forms.password} onChange = {handle_passwordChange} type ='password' placeholder='*******' required/>
-      </label>
+       <label >Введите пароль <div
+      className="input-box"> <i className='bx bxs-lock-alt'></i>
+      <input  value = {forms.password} onChange = {(e) => {SetForms({...forms, password: e.target.value})}} type ='password' minLength={9} maxLength={20} placeholder = '*******' required/>
+      
+      </div></label>
+       <button type="submit">Войти</button>
       </form>
       </>
      )
       }
       
       {method ==='card' && (<>
-      <form action='' method='post' >      
-      <label>Введите номер карты
-      <input value={forms.number_card} onChange = {handle_number_cardChange}type = 'text'  placeholder = 'xxxx xxxx xxxx xxxx '/>
-      </label>
-       <label >Введите пароль:
-      <input value={forms.password} onChange = {handle_passwordChange}type ='password'placeholder='*******'  required/>
-      </label>
+      <form action='' method='post' >     
+      <label>Введите номер карты <div className="input-box"> <i className="bxs bxs-credit-card"></i> 
+      <input value={forms.number_card} onChange = {(e) => {SetForms({...forms, number_card: e.target.value})}}type = 'text' minLength={16} maxLength={16}  placeholder = 'xxxx xxxx xxxx xxxx '/>
+      </div></label>
+      <label >Введите пароль <div
+      className="input-box"> <i className='bx bxs-lock-alt'></i>
+      <input  value = {forms.password} onChange = {(e) => {SetForms({...forms, password: e.target.value})}} type ='password' minLength={9} maxLength={20} placeholder = '*******' required/>     
+      </div></label>
+       <button type="submit">Войти</button>
       </form>
       </>
       )}
+
       {method === 'login' && (<>
-      <form action=''  method='post' >
-      <label >Введите логин
-      <input value={forms.login} onChange={handle_loginChange} type = 'text'placeholder='Name' required/>
-      <i className='bx bx-user'></i>
-      </label>
-      <label >Введите пароль
-        <input  value = {forms.password} onChange={handle_passwordChange} type ='password' placeholder = '*******' required/>
-      <i className='bx bxs-lock-alt'></i>
-      </label>
+      <form action=''  method='post' >    
+      <label >Введите логин 
+      <div className="input-box"> <i className='bx bx-user'></i>
+      <input  value={forms.login} onChange = {(e) => {SetForms({...forms, login: e.target.value})}} type = 'text'placeholder='Name' required/>    
+      </div></label>
+      <label >Введите пароль <div
+      className="input-box"> <i className='bx bxs-lock-alt'></i>
+        <input  value = {forms.password} onChange = {(e) => {SetForms({...forms, password: e.target.value})}} type ='password' minLength={9} maxLength={20} placeholder = '*******' required/>
+      </div></label>
+      <button type="submit">Войти</button>
       </form>
       </>)}
     </div>

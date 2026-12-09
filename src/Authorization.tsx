@@ -1,17 +1,21 @@
 import { useState } from 'react';
-import './index.css';
-import'./Authorization.css';
 
+import'./Authorization.css';
 import { Link,Route, Routes } from 'react-router-dom';
-function Authorization (){
-return (
-<>
+ 
+
+
+
+export default function Authorization (){
+
+return (<>
 <div className='wrapper'>
-<h1 >Nexus bank</h1>  
+<h1>Nexus bank</h1>  
+
 <nav> 
 <li><Link className="bt" to={{ pathname: "/vxo", search: "?method=phone" }} target="_blank" rel="noopener noreferrer">
     По телефону и паролю
-    </Link>  
+ </Link>  
 </li>
 <li>
 <Link className="bt" to={{ pathname: "/vxo", search: "?method=card" }} target="_blank" rel="noopener noreferrer">
@@ -19,21 +23,15 @@ return (
 </Link>  
 </li>
 <li>
-<Link className="bt" to={{ pathname: "/vxo", search: "?method=qr" }} target="_blank" rel="noopener noreferrer">
-    По Qr 
-</Link>  
-</li>
-<li>
 <Link className="bt" to={{ pathname: "/vxo", search: "?method=login" }} target="_blank" rel="noopener noreferrer">
     По логину и паролю
 </Link>  
 </li>
-<li> <Link to="/register" className="register-link">
-            Создать аккаунт
+<li>
+<Link className="bt"  to={{ pathname: "/Tariffs", search: "?method=Tariffs" }} rel="noopener noreferrer">
+Стать клиентом
 </Link>
 </li>
-
-</nav>
+</nav> 
 </div>
-</>)}
-export default Authorization
+ </>)}

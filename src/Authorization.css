@@ -29,13 +29,35 @@
     background: transparent;
     font-size: 32px;
     margin: 0 0 10px;
+ animation: h1 5s ease-in-out infinite;
 }
+@keyframes h1 {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-10px) scale(1.1);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(10) scale(1.4);
+    }
+
+
+    100% {
+        opacity: 0;
+        transform: translateY(-20px) scale(1);
+    }}
 .wrapper nav{
     display: flex;
     flex-direction: column;
     margin: 15px;}
-.wrapper a,
-.wrapper button {
+
+.wrapper .bt {
     display: block;
     width: 100%;
     padding: 15px;
@@ -56,23 +78,50 @@
     transition: 0.25s;
 }
 
-.wrapper a:hover,
-.wrapper button:hover {
+
+
+
+.wrapper h1 {
+    text-align: center;
+    color: #55e6d0;
+    background: transparent;
+    font-size: 32px;
+    margin: 0 0 10px;
+ animation: h1 5s ease-in-out infinite;
+}
+@keyframes h1 {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-10px) scale(1.1);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(10) scale(1.4);
+    }
+
+
+    100% {
+        opacity: 0;
+        transform: translateY(-20px) scale(1);
+    }}
+.wrapper nav{
+    display: flex;
+    flex-direction: column;
+    margin: 15px;}
+
+
+
+
+.wrapper .bt:hover {
     background: rgba(85, 230, 208, 0.18);
     border-color: #55e6d0;
     box-shadow: 0 0 15px rgba(85, 230, 208, 0.35);
     transform: translateY(-2px);
 }
 
-/* Кнопка регистрации */
-.wrapper .register {
-    margin-top: 12px;
-    color: #10232a;
-    background: #55e6d0;
-    border-color: #55e6d0;
-}
-
-.wrapper .register:hover {
-    background: #80ffeb;
-    box-shadow: 0 0 20px rgba(85, 230, 208, 0.6);
-}

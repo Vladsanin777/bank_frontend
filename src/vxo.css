@@ -30,7 +30,7 @@
     color: #55e6d0;
     background: transparent;
     margin-bottom: 35px;
-    
+    animation: h1 5s ease-in-out infinite;
 }
 
 .wrapper label {
@@ -87,4 +87,24 @@
 .wrapper button:hover {
     background: #55e6d0;
     transform: translateY(-2px);
+}
+.input-box {
+    position: relative;
+    width: 100%;
+}
+
+.input-box i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    color: #55e6d0;
+    font-size: 21px;
+
+    pointer-events: none;
+}
+
+.input-box input {
+    padding-left: 45px;
 }
