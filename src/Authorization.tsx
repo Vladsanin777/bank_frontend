@@ -13,17 +13,17 @@ return (<>
 <h1>Nexus bank</h1>  
 
 <nav> 
-<li><Link className="bt" to={{ pathname: "/vxo", search: "?method=phone" }} target="_blank" rel="noopener noreferrer">
+<li><Link className="bt" to={{ pathname: "/Login", search: "?method=phone" }} target="_blank" rel="noopener noreferrer">
     По телефону и паролю
  </Link>  
 </li>
 <li>
-<Link className="bt" to={{ pathname: "/vxo", search: "?method=card" }} target="_blank" rel="noopener noreferrer">
+<Link className="bt" to={{ pathname: "/Login", search: "?method=card" }} target="_blank" rel="noopener noreferrer">
     По номеру карты и паролю
 </Link>  
 </li>
 <li>
-<Link className="bt" to={{ pathname: "/vxo", search: "?method=login" }} target="_blank" rel="noopener noreferrer">
+<Link className="bt" to={{ pathname: "/Login", search: "?method=login" }} target="_blank" rel="noopener noreferrer">
     По логину и паролю
 </Link>  
 </li>

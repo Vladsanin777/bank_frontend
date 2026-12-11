@@ -1,19 +1,15 @@
 import { Link, Route, Routes } from "react-router-dom"
 import Authorization from "./Authorization"
 import Tariffs from "./Tariffs"
-import Vxo from "./vxo"
+import Login from "./components/Login"
+import Registration from "./components/registration"
 function App() {
-    return (<>
-
-
-
+return (<>
 <Routes>
 <Route path="/" element={<Authorization />} />
-<Route path="/vxo" element={<Vxo />} />
-<Route path="/tariffs" element={<Tariffs />} />
+<Route path="/Login" element={<Login />} />
+<Route path="/Tariffs" element={<Tariffs />} />
+<Route path="/Tariffs/Registration" element={<Registration />} />
 </Routes>
-
-
-
  </> )}
  export default App

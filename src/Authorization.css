@@ -57,7 +57,7 @@
     flex-direction: column;
     margin: 15px;}
 
-.wrapper .bt {
+ .bt {
     display: block;
     width: 100%;
     padding: 15px;
@@ -74,7 +74,7 @@
     font-size: 16px;
     font-weight: 600;
     cursor: pointer;
-
+    
     transition: 0.25s;
 }
 
@@ -125,3 +125,19 @@
     transform: translateY(-2px);
 }
 
+.tariffs-container {
+    display: grid;
+    grid-template-columns: repeat(4, 220px);
+    justify-content: center;
+    gap: 20px;
+}
+.tariff{ 
+    border: 2px solid #55e6d0;
+    border-radius:20px;
+    max-width: 90%;
+    width : 300px;
+    background-color: #266cbd;
+    margin: 10px;
+    padding: 10px;
+    flex-direction: column;
+    color: #e2e8f0;}

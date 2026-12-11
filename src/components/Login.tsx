@@ -1,11 +1,11 @@
 import {Form, useSearchParams} from 'react-router-dom';
 import {useState} from 'react'
-import Authorization from './Authorization';
+import Authorization from '../Authorization';
 import type { ChangeEvent } from 'react';
-import './vxo.css'
+import './Login.css'
 import 'boxicons/css/boxicons.min.css'; 
 
-export default function Vxo() {
+export default function Login() {
   const [searchParams] = useSearchParams();
   const method = searchParams.get('method');  
   const[forms,SetForms] = useState({
@@ -17,8 +17,6 @@ export default function Vxo() {
 
  
 return (<>
-    
-     
       <div className='wrapper'>
       <h1>Nexus bank</h1>
       {method === 'phone' && (<>

@@ -1,5 +1,5 @@
-import './Tariffs.css';
-
+import { Link } from 'react-router';
+import './Authorization.css';
 const tariffs = [
     {
         id: 1,
@@ -25,7 +25,9 @@ const Tariffs = () => {
                 <div key={tariff.id} className="tariff">
                     <h3>{tariff.name}</h3>
                     <p>{tariff.description}</p> 
-
+                    <Link className="bt" to={{ pathname: "./registration", search: `?id=${tariff.id}` }}  rel="noopener noreferrer">
+                    Оформить 
+                    </Link>
                 </div>
             ))}
         </div>
