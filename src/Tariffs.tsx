@@ -1,5 +1,7 @@
-import { Link } from 'react-router';
-import './Authorization.css';
+import { Link } from 'react-router'
+import './Authorization.css'
+
+
 const tariffs = [
     {
         id: 1,
@@ -16,9 +18,9 @@ const tariffs = [
         name: "Premium",
         description: "Повышенный кешбэк, обслуживание без комиссии, увеличенные лимиты и персональная поддержка."
     }
-];
+]
 
-const Tariffs = () => {
+function Tariffs() {
     return (
         <div className="tariffs-container">
             {tariffs.map((tariff) => (
@@ -31,6 +33,7 @@ const Tariffs = () => {
                 </div>
             ))}
         </div>
-    );
-};
-export default Tariffs;
+    )
+}
+
+export default Tariffs
