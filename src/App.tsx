@@ -1,18 +1,50 @@
-import { Link, Route, Routes } from "react-router-dom"
-import Authorization from "./Authorization"
-import Tariffs from "./Tariffs"
-import Login from "./components/Login"
-import Registration from "./components/registration"
+import {
+    Route,
+    Routes
+} from "react-router-dom"
+
+import Entry from "#entry"
+import Login from "#login"
+import Rates from "#rates"
+import Registration from "#reg"
+import Authorization from "#auth"
 
 
 function App() {
     return (
         <>
             <Routes>
-                <Route path="/" element={<Authorization />} />
-                <Route path="/Login" element={<Login />} />
-                <Route path="/Tariffs" element={<Tariffs />} />
-                <Route path="/Tariffs/Registration" element={<Registration />} />
+                <Route path="/" element={
+                    <>
+                        <Entry>
+                            <Login />
+                        </Entry>
+                    </>
+                } />
+
+                <Route path="/login" element={
+                    <>
+                        <Entry>
+                            <Login />
+                        </Entry>
+                    </>
+                } />
+
+                <Route path="/rates" element={
+                    <>
+                        <Entry>
+                            <Rates />
+                        </Entry>
+                    </>
+                } />
+
+                <Route path="/registration" element={
+                    <>
+                        <Entry>
+                            <Registration />
+                        </Entry>
+                    </>
+                } />
             </Routes>
         </>
     )

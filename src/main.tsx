@@ -1,13 +1,20 @@
-import React, { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import App from './App';
+import {
+    createRoot
+} from "react-dom/client"
 
-import './index.css'
-import { BrowserRouter,  } from 'react-router-dom';
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
+import {
+    BrowserRouter
+} from 'react-router-dom'
+
+import App from "#src/App"
+
+import 'boxicons/css/boxicons.min.css'
+
+import '#src/style.css'
+
+
+createRoot(document.getElementById("root")!).render(
     <BrowserRouter> 
-      <App />
+        <App />
     </BrowserRouter>
-  </StrictMode>
 )

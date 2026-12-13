@@ -1,27 +1,37 @@
 {
-  "name": "bank_frontend",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "@types/js-cookie": "^3.0.6",
-    "boxicons": "^2.1.4",
-    "js-cookie": "^3.0.8",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-router-dom": "^7.18.6"
-  },
-  "devDependencies": {
-    "@types/react": "^18.3.3",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.1",
-    "typescript": "^5.2.2",
-    "vite": "^5.3.1"
-  }
+    "name": "bank_frontend",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build",
+        "lint": "eslint .",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "@types/js-cookie": "^3.0.6",
+        "boxicons": "^2.1.4",
+        "js-cookie": "^3.0.8",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "react-router-dom": "^7.18.6"
+    },
+    "devDependencies": {
+        "@types/react": "^18.3.3",
+        "@types/react-dom": "^18.3.1",
+        "@vitejs/plugin-react": "^4.3.1",
+        "typescript": "^5.2.2",
+        "vite": "^5.3.1"
+    },
+    "imports": {
+        "#src/*": "./src/*",
+        "#entry/*": "./src/entry/*",
+        "#login/*": "./src/entry/login/*",
+        "#entry": "./src/entry/Entry.tsx",
+        "#rates": "./src/entry/Rates.tsx",
+        "#login": "./src/entry/Login.tsx",
+        "#reg": "./src/entry/Registration.tsx",
+        "#auth": "./src/entry/Authorization.tsx"
+    }
 }
